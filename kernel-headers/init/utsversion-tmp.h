@@ -1,0 +1,1 @@
+#define UTS_VERSION "#1 SMP PREEMPT Thu Jan  1 00:00:00 UTC 1970"
